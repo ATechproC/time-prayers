@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/assets/styles/style.css">
+    <script src="/assets/scripts/script.js" defer></script>
+    <script src="/node_modules/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="cities">
+            <label id="city">choose your city : </label>
+            <select for="city" name="ville">
+                <option value="Casablanca">Casablanca</option>
+                <option value="Berrechid" selected>Berrechid</option>
+                <option value="Rabat">Rabat</option>
+                <option value="Marrakech">Marrakech</option>
+                <option value="Fès">Fès</option>
+                <option value="Tanger">Tanger</option>
+                <option value="Agadir">Agadir</option>
+                <option value="Oujda">Oujda</option>
+                <option value="Meknès">Meknès</option>
+                <option value="Tétouan">Tétouan</option>
+                <option value="Essaouira">Essaouira</option>
+                <option value="Laayoune">Laayoune</option>
+            </select>
+        </div>
+        <div class="content" style="display: none;">
+            <div class="date">
+                <p></p>
+            </div>
+            <div class="box-items">
+                <div class="item">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
