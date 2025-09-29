@@ -1,3 +1,5 @@
+import axios from "axios";
+
 let currentDate = new Date();
 document.querySelector(".date > p").innerHTML = currentDate.toDateString();
 let country = "Morocco";
