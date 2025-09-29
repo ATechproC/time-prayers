@@ -101,6 +101,7 @@ body {
     font-size: 19px;
     text-transform: capitalize;
     width: 300px;
+    margin-left: 20px;
 }
 
 select[for="city"] {
